@@ -9,13 +9,13 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 323a46d6-6bd0-4b8e-9ffb-d10f55140047
+  uuid: cced922d-fa16-4295-8793-26d879082181
   ws-opts:
     headers:
       Host: expired.example.com
     path: /expired
 - name: 中国联通节点1
-  password: 94d82135-249f-4ec1-bfa2-a98c68a20e42
+  password: 2574339e-01e0-47ff-a3ee-81590149675b
   port: 5443
   server: 115.231.220.33
   skip-cert-verify: true
@@ -23,7 +23,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点
-  password: 94d82135-249f-4ec1-bfa2-a98c68a20e42
+  password: 2574339e-01e0-47ff-a3ee-81590149675b
   port: 443
   server: 103.137.63.77
   skip-cert-verify: true
@@ -31,7 +31,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点2
-  password: 94d82135-249f-4ec1-bfa2-a98c68a20e42
+  password: 2574339e-01e0-47ff-a3ee-81590149675b
   port: 443
   server: 118.232.199.29
   skip-cert-verify: true
@@ -39,7 +39,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点3
-  password: 94d82135-249f-4ec1-bfa2-a98c68a20e42
+  password: 2574339e-01e0-47ff-a3ee-81590149675b
   port: 443
   server: 118.232.199.14
   skip-cert-verify: true
@@ -56,7 +56,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: de703931-2176-4a23-a4b5-6fc4fbd73651
+  uuid: 3edd9214-2b61-4fb5-8e2e-7f11ecef74f6
   ws-opts:
     path: /
 - alterId: 0
@@ -69,7 +69,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: de703931-2176-4a23-a4b5-6fc4fbd73651
+  uuid: 3edd9214-2b61-4fb5-8e2e-7f11ecef74f6
   ws-opts:
     path: /
 - alterId: 0
@@ -82,7 +82,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: de703931-2176-4a23-a4b5-6fc4fbd73651
+  uuid: 3edd9214-2b61-4fb5-8e2e-7f11ecef74f6
   ws-opts:
     headers:
       Host: gw.alicdn.com
@@ -97,11 +97,37 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: de703931-2176-4a23-a4b5-6fc4fbd73651
+  uuid: 3edd9214-2b61-4fb5-8e2e-7f11ecef74f6
   ws-opts:
     path: /
+- cipher: aes-128-gcm
+  name: 美国洛杉矶 SHADOWSOCKS
+  password: dab6bbab-40de-4799-a8f6-612a59f38945
+  port: 8388
+  server: 107.174.142.61
+  type: ss
+  udp: true
+- name: 美国洛杉矶 TROJAN TLS
+  password: dab6bbab-40de-4799-a8f6-612a59f38945
+  port: 9443
+  server: 107.174.142.61
+  skip-cert-verify: true
+  sni: tianmenlongvpn.duckdns.org
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 美国洛杉矶 VMESS TLS
+  port: 12443
+  server: 107.174.142.61
+  servername: tianmenlongvpn.duckdns.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: dab6bbab-40de-4799-a8f6-612a59f38945
 - name: 美国高速节点1
-  password: 94d82135-249f-4ec1-bfa2-a98c68a20e42
+  password: 2574339e-01e0-47ff-a3ee-81590149675b
   port: 1443
   server: 144.34.178.66
   skip-cert-verify: true
