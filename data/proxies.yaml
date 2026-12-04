@@ -9,77 +9,21 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 5cec3f7c-7833-41fa-ae10-fbef705a6f79
+  uuid: 0aec3254-b47d-43e4-8014-31b898da99ce
   ws-opts:
     headers:
       Host: expired.example.com
     path: /expired
 - name: 中国联通节点1
-  password: 3ca687c4-b6db-4ef9-bc85-dc04e49b4a2d
+  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
   port: 5443
   server: 115.231.220.33
   skip-cert-verify: true
   sni: nodecn1.jiayinetwork.es
   type: trojan
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 俄罗斯
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 40439
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 俄罗斯 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20141
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 加拿大 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20033
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 印尼A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20043
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 印度 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20040
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 印度尼西亚
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 41135
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 台湾
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 41024
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 台湾A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20147
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
 - name: 台湾高速节点
-  password: 3ca687c4-b6db-4ef9-bc85-dc04e49b4a2d
+  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
   port: 443
   server: 103.137.63.77
   skip-cert-verify: true
@@ -87,7 +31,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点2
-  password: 3ca687c4-b6db-4ef9-bc85-dc04e49b4a2d
+  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
   port: 443
   server: 118.232.199.29
   skip-cert-verify: true
@@ -95,7 +39,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点3
-  password: 3ca687c4-b6db-4ef9-bc85-dc04e49b4a2d
+  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
   port: 443
   server: 118.232.199.14
   skip-cert-verify: true
@@ -112,86 +56,9 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: ee278dd3-7117-466f-b8d0-5e3e4ec6a5e7
+  uuid: 82902ef9-0e48-491d-919a-7ce9c7cacb48
   ws-opts:
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: 土耳其
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 41027
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 土耳其A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20096
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 新加坡
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 41015
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 新加坡A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20042
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 日本B
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 40016
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 法国
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 40038
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 法国 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20036
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 波兰
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 40123
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 波兰 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20035
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 泰国
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 41009
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 泰国 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20142
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 深圳
@@ -202,44 +69,9 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: ee278dd3-7117-466f-b8d0-5e3e4ec6a5e7
+  uuid: 82902ef9-0e48-491d-919a-7ce9c7cacb48
   ws-opts:
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: 澳大利亚
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 41047
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 澳大利亚 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20091
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 澳门
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 50022
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 澳门 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20055
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 瑞士 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20048
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 美国
@@ -250,25 +82,11 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: ee278dd3-7117-466f-b8d0-5e3e4ec6a5e7
+  uuid: 82902ef9-0e48-491d-919a-7ce9c7cacb48
   ws-opts:
     headers:
       Host: gw.alicdn.com
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: 美国 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20045
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 美国 B
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20057
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 美国02
@@ -279,18 +97,11 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: ee278dd3-7117-466f-b8d0-5e3e4ec6a5e7
+  uuid: 82902ef9-0e48-491d-919a-7ce9c7cacb48
   ws-opts:
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: 美国A
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 44044
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
 - name: 美国高速节点1
-  password: 3ca687c4-b6db-4ef9-bc85-dc04e49b4a2d
+  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
   port: 1443
   server: 144.34.178.66
   skip-cert-verify: true
@@ -302,82 +113,5 @@ proxies:
   password: service-announcement-information-only
   port: 1
   server: 127.0.0.1
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 英国
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 40110
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 英国 A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20044
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 韩国
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 41089
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 韩国B
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20049
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 马来西亚A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20031
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 日本A-1A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20095
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 日本A-1B
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 40015
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 香港A-1A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 52547
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 香港A-1B
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 41000
-  server: newxunlinknode.csdjhajkshdjkas.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 香港B-1A
-  password: 13fd65dd-1620-4eab-9ed2-7e453da1a7e0
-  port: 20039
-  server: newsnail.normal.main.fastsnaillink.com
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 香港B-1B
-  password: ff34e82c-1e36-40bb-9ed2-71a15cd0eb81
-  port: 41001
-  server: newxunlinknode.csdjhajkshdjkas.com
   type: ss
   udp: true
