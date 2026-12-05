@@ -9,13 +9,13 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 0aec3254-b47d-43e4-8014-31b898da99ce
+  uuid: acd8d306-c6b9-4343-af60-cff392d2c897
   ws-opts:
     headers:
       Host: expired.example.com
     path: /expired
 - name: 中国联通节点1
-  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
+  password: f8cbcd99-77a4-459e-95de-f5a7362a6dca
   port: 5443
   server: 115.231.220.33
   skip-cert-verify: true
@@ -23,7 +23,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点
-  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
+  password: f8cbcd99-77a4-459e-95de-f5a7362a6dca
   port: 443
   server: 103.137.63.77
   skip-cert-verify: true
@@ -31,7 +31,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点2
-  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
+  password: f8cbcd99-77a4-459e-95de-f5a7362a6dca
   port: 443
   server: 118.232.199.29
   skip-cert-verify: true
@@ -39,7 +39,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点3
-  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
+  password: f8cbcd99-77a4-459e-95de-f5a7362a6dca
   port: 443
   server: 118.232.199.14
   skip-cert-verify: true
@@ -56,7 +56,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 82902ef9-0e48-491d-919a-7ce9c7cacb48
+  uuid: 9fb0f20e-e275-4c9d-8153-5609e82d3f53
   ws-opts:
     path: /
 - alterId: 0
@@ -69,7 +69,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 82902ef9-0e48-491d-919a-7ce9c7cacb48
+  uuid: 9fb0f20e-e275-4c9d-8153-5609e82d3f53
   ws-opts:
     path: /
 - alterId: 0
@@ -82,7 +82,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 82902ef9-0e48-491d-919a-7ce9c7cacb48
+  uuid: 9fb0f20e-e275-4c9d-8153-5609e82d3f53
   ws-opts:
     headers:
       Host: gw.alicdn.com
@@ -97,11 +97,11 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 82902ef9-0e48-491d-919a-7ce9c7cacb48
+  uuid: 9fb0f20e-e275-4c9d-8153-5609e82d3f53
   ws-opts:
     path: /
 - name: 美国高速节点1
-  password: a8d86306-b215-4b98-bd22-ac976ab3f0be
+  password: f8cbcd99-77a4-459e-95de-f5a7362a6dca
   port: 1443
   server: 144.34.178.66
   skip-cert-verify: true
