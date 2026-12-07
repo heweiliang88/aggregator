@@ -9,13 +9,13 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: f90b5fce-3e98-429f-ae5a-60b0bbbfc0d5
+  uuid: 175363ea-a383-40ff-97c9-d2244a12196f
   ws-opts:
     headers:
       Host: expired.example.com
     path: /expired
 - name: 中国联通节点1
-  password: fd7b68f7-33b9-42e4-9255-16e74377b63d
+  password: 12f8aca9-bb0a-4909-bf4e-5a97c9d824db
   port: 5443
   server: 115.231.220.33
   skip-cert-verify: true
@@ -23,7 +23,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点
-  password: fd7b68f7-33b9-42e4-9255-16e74377b63d
+  password: 12f8aca9-bb0a-4909-bf4e-5a97c9d824db
   port: 443
   server: 103.137.63.77
   skip-cert-verify: true
@@ -31,7 +31,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点2
-  password: fd7b68f7-33b9-42e4-9255-16e74377b63d
+  password: 12f8aca9-bb0a-4909-bf4e-5a97c9d824db
   port: 443
   server: 118.232.199.29
   skip-cert-verify: true
@@ -39,7 +39,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点3
-  password: fd7b68f7-33b9-42e4-9255-16e74377b63d
+  password: 12f8aca9-bb0a-4909-bf4e-5a97c9d824db
   port: 443
   server: 118.232.199.14
   skip-cert-verify: true
@@ -56,7 +56,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 346b08f9-2adb-43f5-a866-2f9fb425745f
+  uuid: e56adec4-257a-4dc8-bd12-b6f06d934801
   ws-opts:
     path: /
 - alterId: 0
@@ -69,7 +69,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 346b08f9-2adb-43f5-a866-2f9fb425745f
+  uuid: e56adec4-257a-4dc8-bd12-b6f06d934801
   ws-opts:
     path: /
 - alterId: 0
@@ -82,7 +82,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 346b08f9-2adb-43f5-a866-2f9fb425745f
+  uuid: e56adec4-257a-4dc8-bd12-b6f06d934801
   ws-opts:
     headers:
       Host: gw.alicdn.com
@@ -97,11 +97,11 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 346b08f9-2adb-43f5-a866-2f9fb425745f
+  uuid: e56adec4-257a-4dc8-bd12-b6f06d934801
   ws-opts:
     path: /
 - name: 美国高速节点1
-  password: fd7b68f7-33b9-42e4-9255-16e74377b63d
+  password: 12f8aca9-bb0a-4909-bf4e-5a97c9d824db
   port: 1443
   server: 144.34.178.66
   skip-cert-verify: true
