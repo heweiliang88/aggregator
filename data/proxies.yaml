@@ -9,13 +9,13 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 073c039e-86fd-4136-8ae8-acf9cdf3bcab
+  uuid: e81848a2-85e1-4234-9a43-9b172701abbe
   ws-opts:
     headers:
       Host: expired.example.com
     path: /expired
 - name: 中国联通节点1
-  password: 5000371e-f886-4182-957a-3fd7693be83f
+  password: 6266c4a7-c107-4fb5-a561-997bc0085bca
   port: 5443
   server: 115.231.220.33
   skip-cert-verify: true
@@ -23,7 +23,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点
-  password: 5000371e-f886-4182-957a-3fd7693be83f
+  password: 6266c4a7-c107-4fb5-a561-997bc0085bca
   port: 443
   server: 103.137.63.77
   skip-cert-verify: true
@@ -31,7 +31,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点2
-  password: 5000371e-f886-4182-957a-3fd7693be83f
+  password: 6266c4a7-c107-4fb5-a561-997bc0085bca
   port: 443
   server: 118.232.199.29
   skip-cert-verify: true
@@ -39,7 +39,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点3
-  password: 5000371e-f886-4182-957a-3fd7693be83f
+  password: 6266c4a7-c107-4fb5-a561-997bc0085bca
   port: 443
   server: 118.232.199.14
   skip-cert-verify: true
@@ -56,7 +56,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: ec771728-5088-43c1-b42c-4a76263e07fd
+  uuid: a98cefa0-bd80-414e-8dde-bfebd0006d2e
   ws-opts:
     path: /
 - alterId: 0
@@ -69,7 +69,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: ec771728-5088-43c1-b42c-4a76263e07fd
+  uuid: a98cefa0-bd80-414e-8dde-bfebd0006d2e
   ws-opts:
     path: /
 - alterId: 0
@@ -82,7 +82,7 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: ec771728-5088-43c1-b42c-4a76263e07fd
+  uuid: a98cefa0-bd80-414e-8dde-bfebd0006d2e
   ws-opts:
     headers:
       Host: gw.alicdn.com
@@ -97,11 +97,11 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: ec771728-5088-43c1-b42c-4a76263e07fd
+  uuid: a98cefa0-bd80-414e-8dde-bfebd0006d2e
   ws-opts:
     path: /
 - name: 美国高速节点1
-  password: 5000371e-f886-4182-957a-3fd7693be83f
+  password: 6266c4a7-c107-4fb5-a561-997bc0085bca
   port: 1443
   server: 144.34.178.66
   skip-cert-verify: true
