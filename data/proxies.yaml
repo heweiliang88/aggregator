@@ -9,49 +9,13 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: c6fcc033-6403-400f-9621-d17788a31233
+  uuid: 583c9c91-d3fc-422b-a88c-36460a0954a1
   ws-opts:
     headers:
       Host: expired.example.com
     path: /expired
-- cipher: chacha20-ietf-poly1305
-  name: HK-SHADOWSOCKS
-  password: ec3e69ee-7e17-4bfc-bdcb-53a0022866c3
-  port: 2096
-  server: hk.juzivpn.icu
-  type: ss
-  udp: true
-- name: HK-TROJAN-WS
-  network: ws
-  password: ec3e69ee-7e17-4bfc-bdcb-53a0022866c3
-  port: 2087
-  server: cf.juzivpn.icu
-  skip-cert-verify: true
-  sni: cdn.juzivpn.icu
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: cdn.juzivpn.icu
-    path: /juzitj
-- alterId: 0
-  cipher: auto
-  name: HK-VMESS-WS
-  network: ws
-  port: 2083
-  server: cf.juzivpn.icu
-  servername: cdn.juzivpn.icu
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: ec3e69ee-7e17-4bfc-bdcb-53a0022866c3
-  ws-opts:
-    headers:
-      Host: cdn.juzivpn.icu
-    path: /juzivm
 - name: 中国联通节点1
-  password: bb2a9988-8b14-4836-9cd9-aefd4f7039e9
+  password: 9a1e3a61-48e2-470a-832f-35c5411ed47b
   port: 5443
   server: 115.231.220.33
   skip-cert-verify: true
@@ -59,7 +23,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点
-  password: bb2a9988-8b14-4836-9cd9-aefd4f7039e9
+  password: 9a1e3a61-48e2-470a-832f-35c5411ed47b
   port: 443
   server: 103.137.63.77
   skip-cert-verify: true
@@ -67,7 +31,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点2
-  password: bb2a9988-8b14-4836-9cd9-aefd4f7039e9
+  password: 9a1e3a61-48e2-470a-832f-35c5411ed47b
   port: 443
   server: 118.232.199.29
   skip-cert-verify: true
@@ -75,7 +39,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点3
-  password: bb2a9988-8b14-4836-9cd9-aefd4f7039e9
+  password: 9a1e3a61-48e2-470a-832f-35c5411ed47b
   port: 443
   server: 118.232.199.14
   skip-cert-verify: true
@@ -83,7 +47,7 @@ proxies:
   type: trojan
   udp: true
 - name: 美国高速节点1
-  password: bb2a9988-8b14-4836-9cd9-aefd4f7039e9
+  password: 9a1e3a61-48e2-470a-832f-35c5411ed47b
   port: 1443
   server: 144.34.178.66
   skip-cert-verify: true
