@@ -9,13 +9,13 @@ proxies:
   tls: false
   type: vmess
   udp: true
-  uuid: 4d3a2b99-987d-4120-9dd8-70fa170ca16c
+  uuid: fc405783-c69f-4265-9700-4606bb65776d
   ws-opts:
     headers:
       Host: expired.example.com
     path: /expired
 - name: 中国联通节点1
-  password: 2f57fe9d-f3fe-4c44-bf57-88da52750cf7
+  password: 5ba2de9c-db1e-4688-b912-eb4f56413083
   port: 5443
   server: 115.231.220.33
   skip-cert-verify: true
@@ -23,7 +23,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点
-  password: 2f57fe9d-f3fe-4c44-bf57-88da52750cf7
+  password: 5ba2de9c-db1e-4688-b912-eb4f56413083
   port: 443
   server: 103.137.63.77
   skip-cert-verify: true
@@ -31,7 +31,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点2
-  password: 2f57fe9d-f3fe-4c44-bf57-88da52750cf7
+  password: 5ba2de9c-db1e-4688-b912-eb4f56413083
   port: 443
   server: 118.232.199.29
   skip-cert-verify: true
@@ -39,7 +39,7 @@ proxies:
   type: trojan
   udp: true
 - name: 台湾高速节点3
-  password: 2f57fe9d-f3fe-4c44-bf57-88da52750cf7
+  password: 5ba2de9c-db1e-4688-b912-eb4f56413083
   port: 443
   server: 118.232.199.14
   skip-cert-verify: true
@@ -47,7 +47,7 @@ proxies:
   type: trojan
   udp: true
 - name: 美国高速节点1
-  password: 2f57fe9d-f3fe-4c44-bf57-88da52750cf7
+  password: 5ba2de9c-db1e-4688-b912-eb4f56413083
   port: 1443
   server: 144.34.178.66
   skip-cert-verify: true
